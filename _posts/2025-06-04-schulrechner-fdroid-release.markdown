@@ -5,13 +5,13 @@ date:   2025-06-04 12:00:00 +0100
 categories: schulrechner
 pin: true
 image:
-  path: /assets/img/featureGraphic.png
+  path: /assets/img/schulrechner/featureGraphic.png
   alt: The Schulrechner
 ---
 
-[![Open in Browser](/assets/img/web_badge.png)](/schulrechner)
-[![Get it on F-Droid](/assets/img/fdroid_badge.png)](https://f-droid.org/packages/io.cardijey.schulrechner)
-[![Get it on Flathub](/assets/img/flathub_badge.png)](https://flathub.org/apps/io.github.CardiJey.schulrechner)
+[![Open in Browser](/assets/img/schulrechner/web_badge.png)](/schulrechner)
+[![Get it on F-Droid](/assets/img/schulrechner/fdroid_badge.png)](https://f-droid.org/packages/io.cardijey.schulrechner)
+[![Get it on Flathub](/assets/img/schulrechner/flathub_badge.png)](https://flathub.org/apps/io.github.CardiJey.schulrechner)
 
 _Get it on F-Droid, Flathub or open in Browser!_
 
